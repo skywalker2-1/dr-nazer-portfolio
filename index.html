@@ -238,7 +238,13 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
 #posters.grid .fig img{aspect-ratio:1/1;object-fit:contain;background:#ECEFE0;border-radius:4px}
 #posters.grid .fig h4{font-size:14px;line-height:1.55}
 #posters.grid .fig .m{font-size:14px}
-.books .fig{flex:0 1 240px}
+.books.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,45%),1fr));gap:16px;align-items:stretch}
+.books .fig{max-width:none;min-width:0;background:#fff;padding:10px 10px 14px;box-shadow:0 2px 0 var(--tint2);display:flex;flex-direction:column}
+.books .fig:hover{box-shadow:0 10px 24px rgba(40,50,30,.18)}
+.books .fig img{aspect-ratio:3/4;object-fit:contain;background:#ECEFE0;border-radius:4px}
+.books .fig h4{font-size:15px;line-height:1.55}
+.books .fig .m{font-size:13.5px}
+.books .fig.soon{min-height:0}
 </style>
 </head>
 <body>
