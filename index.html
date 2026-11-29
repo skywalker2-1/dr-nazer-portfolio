@@ -219,6 +219,13 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
 .paper .y{font-size:28px;font-weight:900;color:var(--gold-t);min-width:70px}
 .paper b{display:block;font-size:20px;line-height:1.6}.paper>div span{display:block;font-size:16px;color:#555;margin-top:2px;line-height:1.7}
 .paper a{display:inline-block;margin-top:6px;color:var(--sage-d);font-weight:700;text-decoration:underline}
+#media .grid .fig{flex:0 1 calc(33.333% - 19px);max-width:none;min-width:260px}
+#media .grid .fig img{aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:4px}
+#media .grid .fig figcaption{padding-top:10px}
+#media .grid .fig h4{font-size:17px}
+#posters.grid .fig,#certgrid.grid .fig{flex:0 1 calc(25% - 21px);min-width:230px;max-width:none}
+@media(max-width:700px){#media .grid .fig,#posters.grid .fig,#certgrid.grid .fig{flex-basis:100%}}
+.letter{max-width:520px}
 </style>
 </head>
 <body>
@@ -358,9 +365,6 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
       <figure class="fig"><button data-lb="series" data-cap="العربية في عصر الذكاء الاصطناعي — الجمعة ٣١ أكتوبر ٢٠٢٥"><img src="img/r_post80.jpg" alt="ملصق الندوة" loading="lazy"></button><figcaption><h4>العربية في عصر الذكاء الاصطناعي</h4><div class="m">أ.د. سيف الدين طه الفقراء — الجمعة ٣١ أكتوبر ٢٠٢٥</div></figcaption></figure>
       <figure class="fig"><button data-lb="series" data-cap="الكفاية الثقافية عبر برامج تعلم العربية — الجلسة الثالثة"><img src="img/r_post81.jpg" alt="ملصق الجلسة الثالثة" loading="lazy"></button><figcaption><h4>الكفاية الثقافية عبر برامج تعلم العربية</h4><div class="m">الجلسة الثالثة — ١٤ نوفمبر</div></figcaption></figure>
       <figure class="fig"><button data-lb="series" data-cap="تقنيات السرد في الرواية العربية — الجلسة السادسة"><img src="img/r_post83.jpg" alt="ملصق الجلسة السادسة" loading="lazy"></button><figcaption><h4>تقنيات السرد في الرواية العربية</h4><div class="m">الجلسة السادسة — ٥ ديسمبر</div></figcaption></figure>
-      <figure class="fig"><button data-lb="series" data-cap="العرب واللغة العربية — الجمعة ٧ نوفمبر ٢٠٢٥"><img src="img/p_zahrani.jpg" alt="ملصق جلسة العرب واللغة العربية" loading="lazy"></button><figcaption><h4>العرب واللغة العربية</h4><div class="m">أ.د. عايد الزهراني — ٧ نوفمبر ٢٠٢٥</div></figcaption></figure>
-      <figure class="fig"><button data-lb="series" data-cap="التوكل — ٢٨ نوفمبر ٢٠٢٥"><img src="img/p_tawakkul.jpg" alt="ملصق جلسة التوكل" loading="lazy"></button><figcaption><h4>جلسة التوكل</h4><div class="m">٢٨ نوفمبر ٢٠٢٥</div></figcaption></figure>
-      <figure class="fig"><button data-lb="series" data-cap="اليوم العالمي للغة العربية — الخميس ١٨ ديسمبر ٢٠٢٥"><img src="img/p_wald.jpg" alt="ملصق اليوم العالمي للغة العربية ٢٠٢٥" loading="lazy"></button><figcaption><h4>اليوم العالمي للغة العربية</h4><div class="m">الخميس ١٨ ديسمبر ٢٠٢٥</div></figcaption></figure>
     </div>
   </div>
   <div class="wrap rv">
@@ -374,12 +378,8 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
   <div class="wrap mid rv">
     <div class="feat">
       <figure class="fig" style="max-width:380px"><button data-lb="lec" data-cap="محاضرة: واقع اللغة العربية في الهند — منطقة كيرلا أنموذجًا"><img src="img/r_lecture.jpg" alt="ملصق المحاضرة" loading="lazy"></button></figure>
-      <div><div class="k">محاضرة</div><h3>واقع اللغة العربية في الهند</h3><p>«منطقة كيرلا أنموذجًا» — محاضرة بدعوة من مركز الأمير عبدالمحسن بن جلوي للبحوث والدراسات الإسلامية، بثٌّ مباشر عبر زووم، فبراير ٢٠٢٦.</p><p class="srcs"><a href="https://youtu.be/LETpxNRe6PM">مشاهدة المحاضرة على يوتيوب</a></p><figure class="fig sm" style="margin-top:18px"><button data-lb="lec" data-cap="شهادة مشاركة — مركز الأمير عبدالمحسن بن جلوي"><img src="img/c_jalawi.jpg" alt="شهادة مركز الأمير عبدالمحسن بن جلوي" loading="lazy"></button></figure></div>
+      <div><div class="k">محاضرة</div><h3>واقع اللغة العربية في الهند</h3><p>«منطقة كيرلا أنموذجًا» — محاضرة بدعوة من مركز الأمير عبدالمحسن بن جلوي للبحوث والدراسات الإسلامية، بثٌّ مباشر عبر زووم، فبراير ٢٠٢٦.</p><p class="srcs"><a href="https://youtu.be/LETpxNRe6PM">مشاهدة المحاضرة على يوتيوب</a></p></div>
     </div>
-  </div>
-  <div class="wrap rv">
-    <div class="sec-head"><span class="n">١١</span><h2>التدريس</h2></div>
-    <p class="lead" style="max-width:860px;line-height:2.05">محاضر في كلية إشاعة الإسلام العربية (٢٠١٧–٢٠١٨)، وكلية سري نيلكانتا الحكومية (٢٠١٨–٢٠١٩)، وكلية دار العلوم العربية، فازكاد (٢٠٢٥–٢٠٢٦). في الأخيرة درّس أدب التفسير والحديث، والنحو، والبلاغة، والكتابة الإبداعية على مستوى الدرجة الجامعية، وأرشد طلبة السنة الأولى، وأشرف على خمسة مشاريع تخرج في اللغة العربية والترجمة.</p>
   </div>
 </section>
 
@@ -392,12 +392,14 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
   </div>
   <div class="wrap rv">
     <div class="sec-head"><span class="n">٠</span><h2>خمس مشاركات رسمية</h2></div>
-    <div class="grid">
-      <figure class="fig"><button data-lb="uae" data-cap="ALLT 2022 — جامعة زايد"><img src="img/r_allt22.jpg" alt="ALLT 2022 — جامعة زايد" loading="lazy"></button><figcaption><h4>المؤتمر الدولي للسانيات التطبيقية وتعليم اللغات</h4><div class="m">جامعة زايد · ٢٠٢٢</div></figcaption></figure>
-      <figure class="fig"><button data-lb="uae" data-cap="ALLT 2023 — جامعة زايد"><img src="img/r_allt23.jpg" alt="ALLT 2023 — جامعة زايد" loading="lazy"></button><figcaption><h4>المؤتمر الدولي للسانيات التطبيقية وتعليم اللغات</h4><div class="m">جامعة زايد، دبي · ٢٠٢٣</div></figcaption></figure>
-      <figure class="fig"><button data-lb="uae" data-cap="ALLT 2024 — جامعة زايد"><img src="img/r_allt24.jpg" alt="ALLT 2024 — جامعة زايد" loading="lazy"></button><figcaption><h4>المؤتمر الدولي للسانيات التطبيقية وتعليم اللغات</h4><div class="m">جامعة زايد، دبي · ٢٠٢٤</div></figcaption></figure>
-      <figure class="fig"><button data-lb="uae" data-cap="شهادة شكر — مركز الشيخ محمد بن خالد الثقافي"><img src="img/c_bmk.jpg" alt="شهادة شكر — مركز الشيخ محمد بن خالد الثقافي" loading="lazy"></button><figcaption><h4>مركز الشيخ محمد بن خالد الثقافي</h4><div class="m">شهادة شكر وتقدير · مايو ٢٠٢٠</div></figcaption></figure>
-      <figure class="fig"><button data-lb="uae" data-cap="شهادة مشاركة — مركز الأمير عبدالمحسن بن جلوي"><img src="img/c_jalawi.jpg" alt="شهادة مشاركة — مركز الأمير عبدالمحسن بن جلوي" loading="lazy"></button><figcaption><h4>مركز الأمير عبدالمحسن بن جلوي</h4><div class="m">شهادة مشاركة في المحاضرة</div></figcaption></figure>
+    <div class="lcards">
+      <div class="lc"><b>ALLT 2022 — جامعة زايد</b><span>المؤتمر الدولي للسانيات التطبيقية وتعليم اللغات (الشهادات في قسم البحث)</span></div>
+      <div class="lc"><b>ALLT 2023 — جامعة زايد، دبي</b><span>«التجربة التدريسية في تعليم العربية لغير الناطقين بها: العربية بالهند أنموذجًا»</span></div>
+      <div class="lc"><b>ALLT 2024 — جامعة زايد، دبي</b><span>«استعمال التكنولوجيا في تعليم اللغة العربية»</span></div>
+    </div>
+    <div class="grid" style="margin-top:24px">
+      <figure class="fig sm"><button data-lb="uae" data-cap="شهادة شكر — مركز الشيخ محمد بن خالد الثقافي، مايو ٢٠٢٠"><img src="img/c_bmk.jpg" alt="شهادة مركز الشيخ محمد بن خالد" loading="lazy"></button><figcaption><h4>مركز الشيخ محمد بن خالد الثقافي</h4><div class="m">شهادة شكر وتقدير · مايو ٢٠٢٠</div></figcaption></figure>
+      <figure class="fig sm"><button data-lb="uae" data-cap="شهادة مشاركة — مركز الأمير عبدالمحسن بن جلوي"><img src="img/c_jalawi.jpg" alt="شهادة مركز الأمير عبدالمحسن بن جلوي" loading="lazy"></button><figcaption><h4>مركز الأمير عبدالمحسن بن جلوي</h4><div class="m">شهادة مشاركة في المحاضرة</div></figcaption></figure>
     </div>
   </div>
   <div class="wrap tint rv">
@@ -442,13 +444,11 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
     <div class="lcards">
       <div class="lc"><b>المستنير في أوراق المورينغا يصور حياة المغتربين الهنود</b><span>العدد ١١ · ٢٠ مارس ٢٠٢٠</span></div>
       <div class="lc"><b>قراءة في كتاب الغياب</b><span>العدد ١٨ · ١٨ مارس ٢٠٢٢</span></div>
-      <div class="lc"><b>قراءة في كتاب الشعر العربي المعاصر بين جملة الأدب وجملة الثقافة</b><span>العدد ٢١ · ١ أبريل ٢٠٢٢</span></div>
-      <div class="lc"><b>رحلة ثقافية عربية في منطقة كيرلا بالهند</b><span>العدد ١٥ · ٢٢ نوفمبر ٢٠٢٤</span></div>
       <a class="lc" href="https://www.al-jazirah.com/2024/20241224/rj5.htm"><b>الهند واللغة العربية في اليوم العالمي للغة العربية</b><span>١٣ ديسمبر ٢٠٢٤ — رابط الصحيفة</span></a>
     </div>
     <div class="grid" style="margin-top:28px">
-      <figure class="fig"><button data-lb="media" data-cap="قراءة في كتاب الشعر العربي المعاصر — الجزيرة الثقافية"><img src="img/m_jaz3.jpg" alt="قراءة في كتاب الشعر العربي المعاصر — الجزيرة الثقافية" loading="lazy"></button><figcaption><h4>قراءة في كتاب الشعر العربي المعاصر</h4><div class="m">١ أبريل ٢٠٢٢</div></figcaption></figure>
-      <figure class="fig"><button data-lb="media" data-cap="رحلة ثقافية عربية في منطقة كيرلا — الجزيرة الثقافية"><img src="img/m_jaz4.jpg" alt="رحلة ثقافية عربية في منطقة كيرلا — الجزيرة الثقافية" loading="lazy"></button><figcaption><h4>رحلة ثقافية عربية في منطقة كيرلا</h4><div class="m">٢٢ نوفمبر ٢٠٢٤</div></figcaption></figure>
+      <figure class="fig"><button data-lb="media" data-cap="قراءة في كتاب الشعر العربي المعاصر — الجزيرة الثقافية"><img src="img/m_jaz3.jpg" alt="قراءة في كتاب الشعر العربي المعاصر — الجزيرة الثقافية" loading="lazy"></button><figcaption><h4>قراءة في كتاب الشعر العربي المعاصر بين جملة الأدب وجملة الثقافة</h4><div class="m">العدد ٢١ · ١ أبريل ٢٠٢٢</div></figcaption></figure>
+      <figure class="fig"><button data-lb="media" data-cap="رحلة ثقافية عربية في منطقة كيرلا — الجزيرة الثقافية"><img src="img/m_jaz4.jpg" alt="رحلة ثقافية عربية في منطقة كيرلا — الجزيرة الثقافية" loading="lazy"></button><figcaption><h4>رحلة ثقافية عربية في منطقة كيرلا بالهند</h4><div class="m">العدد ١٥ · ٢٢ نوفمبر ٢٠٢٤</div></figcaption></figure>
     </div>
   </div>
   <div class="wrap tint rv">
@@ -539,12 +539,7 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
         <h3>أ.د. عبد المجيد إي — قسم اللغة العربية، جامعة كاليكوت</h3>
         <p>باحثًا متميزًا ومربيًا مخلصًا، يحمل شغفًا عميقًا بخدمة اللغة العربية وآدابها، ونجح في تقديم دورات وبرامج تدريبية في اللغة العربية.</p>
       </div>
-      <div class="letter">
-        <figure class="fig"><button data-lb="letters" data-cap="خطاب توصية — د. عبد السلام آي بي، كلية دار العلوم العربية"><img src="img/c_letter_duac.jpg" alt="خطاب توصية من كلية دار العلوم العربية" loading="lazy"></button></figure>
-        <h3>د. عبد السلام آي بي — مدير كلية دار العلوم العربية، فازكاد</h3>
-        <p>محاضر زائر من ١٤ يوليو ٢٠٢٥ إلى ٣١ مارس ٢٠٢٦، ونسّق سلسلة ندوات دولية عن اللغة العربية وثقافتها بمشاركة أساتذة من دول الخليج.</p>
       </div>
-    </div>
   </div>
 </section>
 
@@ -629,8 +624,7 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
       {c:'training',i:'img/c_hr.jpg',t:'شهادة إدارة الموارد البشرية — SkillMoon (A+)',m:'١٠ يوليو ٢٠٢٦'},
       {c:'training',i:'img/c_jusoor.jpg',t:'تأهيل مدرِّبين لتعليم العربية للناطقين بغيرها — منصة جسور',m:'٦٠ ساعة تدريبية، ٢٠٢٦'},
       {c:'training',i:'img/c_emirates.jpg',t:'شهادة مشاركة — ملتقى الإبداع العربي (الإمارات)',m:'أغسطس ٢٠٢٤'},
-      {c:'recognition',i:'img/c_madarin.jpg',t:'شهادة شكر وتقدير — مؤسسة مدارج القيادة، الإمارات العربية المتحدة',m:'٢١ نوفمبر ٢٠٢٦'},
-      {c:'recognition',i:'img/c_family.jpg',t:'شهادة تقدير — مجلة Familierecht',m:'أكتوبر ٢٠٢٦'}]
+      {c:'recognition',i:'img/c_madarin.jpg',t:'شهادة شكر وتقدير — مؤسسة مدارج القيادة، الإمارات العربية المتحدة',m:'٢١ نوفمبر ٢٠٢٦'}]
   };
   function esc(s){return s.replace(/"/g,'&quot;');}
   function render(id,f){
