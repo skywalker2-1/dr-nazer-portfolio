@@ -226,6 +226,11 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
 #posters.grid .fig,#certgrid.grid .fig{flex:0 1 calc(25% - 21px);min-width:230px;max-width:none}
 @media(max-width:700px){#media .grid .fig,#posters.grid .fig,#certgrid.grid .fig{flex-basis:100%}}
 .letter{max-width:520px}
+#certgrid.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr));gap:18px;align-items:start}
+#certgrid.grid .fig{max-width:none;min-width:0}
+#certgrid.grid .fig img{aspect-ratio:4/3;object-fit:cover;object-position:top}
+#certgrid.grid .fig h4{font-size:15px;line-height:1.5}
+#certgrid.grid .fig .m{font-size:14px}
 </style>
 </head>
 <body>
@@ -252,7 +257,7 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
       <p>محاضر متخصص في اللغة العربية، ومترجم، وباحث أكاديمي، ومنسق دولي للبرامج والفعاليات العلمية، يتمتع بخبرة مهنية تزيد على خمس سنوات في التدريس الجامعي والبحث والترجمة والتنسيق الأكاديمي. مؤسس مشارك ومدير لأكاديمية الزميل العلمية بالهند، وقد نسّق أكثر من خمسين برنامجًا دوليًا، وشارك في مؤتمرات ومحافل علمية بالمملكة العربية السعودية والإمارات العربية المتحدة وغيرها من الدول العربية، وله مقالات منشورة في صحف ومجلات سعودية وهندية.</p>
       <div class="btns"><a class="btn fill" href="#contact">تواصل معي</a><a class="btn line" href="#zameel">أكاديمية الزميل</a></div>
     </div>
-    <div class="portrait"><div class="arch"><div><img src="img/portrait2.jpg" alt="الدكتور ناصر ك." width="900" height="1215"></div></div></div>
+    <div class="portrait"><div class="arch"><div><img src="img/portrait3.jpg" alt="الدكتور ناصر ك." width="900" height="1200"></div></div></div>
   </div>
   <div class="stats">
     <div class="stat"><b>٥٠+</b><span>برنامج دولي نسّقه عبر أكاديمية الزميل</span></div>
@@ -427,7 +432,6 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
       <div class="paper"><span class="y">٢٠٢١</span><div><b>الأمومة في أشعار العربي المعاصر</b><span>مجلة حكيم الهند، كيرلا</span></div></div>
       <div class="paper"><span class="y">٢٠٢٠</span><div><b>رحلة أدبية من وهران إلى أرجاء العالم في عصر كورونا</b><span>مجلة كاليكوت، سبتمبر ٢٠٢٠</span><a href="https://drive.google.com/file/d/1Iotd7uh4fepPhuwSBLi1rP_1h4GteO3r/view">رابط المقال</a></div></div>
     </div>
-    <div class="feat" style="margin-top:44px"><figure class="fig" style="max-width:340px"><button data-lb="papers" data-cap="شهادة تقدير — مجلة Familierecht"><img src="img/cert_fam.jpg" alt="شهادة تقدير مجلة Familierecht" loading="lazy"></button></figure><div><div class="k">شهادة تقدير</div><h3 style="font-size:clamp(26px,3vw,38px)">مجلة Familierecht، أكتوبر ٢٠٢٦</h3><p>شهادة تقدير على إسهام الدكتور ناصر في العدد الثاني من المجلد الثاني.</p></div></div>
   </div>
 </section>
 
@@ -624,7 +628,8 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
       {c:'training',i:'img/c_hr.jpg',t:'شهادة إدارة الموارد البشرية — SkillMoon (A+)',m:'١٠ يوليو ٢٠٢٦'},
       {c:'training',i:'img/c_jusoor.jpg',t:'تأهيل مدرِّبين لتعليم العربية للناطقين بغيرها — منصة جسور',m:'٦٠ ساعة تدريبية، ٢٠٢٦'},
       {c:'training',i:'img/c_emirates.jpg',t:'شهادة مشاركة — ملتقى الإبداع العربي (الإمارات)',m:'أغسطس ٢٠٢٤'},
-      {c:'recognition',i:'img/c_madarin.jpg',t:'شهادة شكر وتقدير — مؤسسة مدارج القيادة، الإمارات العربية المتحدة',m:'٢١ نوفمبر ٢٠٢٦'}]
+      {c:'recognition',i:'img/c_family.jpg',t:'شهادة تقدير — مجلة Familierecht',m:'أكتوبر ٢٠٢٦'},
+      {c:'recognition',i:'img/c_madarin.jpg',t:'شكر وتقدير — مؤسسة مدارج القيادة (الإمارات)',m:'٢١ نوفمبر ٢٠٢٦'}]
   };
   function esc(s){return s.replace(/"/g,'&quot;');}
   function render(id,f){
