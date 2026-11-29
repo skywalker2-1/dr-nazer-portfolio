@@ -231,6 +231,14 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
 #certgrid.grid .fig img{aspect-ratio:4/3;object-fit:cover;object-position:top}
 #certgrid.grid .fig h4{font-size:15px;line-height:1.5}
 #certgrid.grid .fig .m{font-size:14px}
+.sec-head h2{line-height:1.35}
+#posters.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(170px,45%),1fr));gap:16px;align-items:stretch}
+#posters.grid .fig{min-width:0;max-width:none;display:flex;flex-direction:column;padding:8px 8px 12px}
+#posters.grid .fig button{flex:none}
+#posters.grid .fig img{aspect-ratio:1/1;object-fit:contain;background:#ECEFE0;border-radius:4px}
+#posters.grid .fig h4{font-size:14px;line-height:1.55}
+#posters.grid .fig .m{font-size:14px}
+.books .fig{flex:0 1 240px}
 </style>
 </head>
 <body>
@@ -309,7 +317,8 @@ a.lc:hover{box-shadow:0 8px 20px rgba(40,50,30,.16)}
     </div>
   </div>
   <div class="wrap rv">
-    <div class="sec-head"><span class="n">٠٣</span><h2>برامج الأكاديمية (أكثر من ٥٠ برنامجًا دوليًا)</h2></div>
+    <div class="sec-head"><span class="n">٠٣</span><h2>برامج الأكاديمية</h2></div>
+    <p class="lead" style="margin:-6px 0 22px;font-weight:700;color:var(--gold-t)">أكثر من ٥٠ برنامجًا دوليًا منذ ٢٠٢١</p>
     <div class="tabs" role="group" aria-label="تصفية البرامج" data-tabs="posters">
       <button class="tab" data-f="all" aria-pressed="true">الكل</button><button class="tab" data-f="2021" aria-pressed="false">٢٠٢١</button><button class="tab" data-f="2022" aria-pressed="false">٢٠٢٢</button><button class="tab" data-f="2024" aria-pressed="false">٢٠٢٤</button><button class="tab" data-f="2025" aria-pressed="false">٢٠٢٥</button><button class="tab" data-f="2026" aria-pressed="false">٢٠٢٦</button>
       <a class="link" href="https://youtube.com/playlist?list=PLhpN5CbDq46LBDXJ0cychw1AtDPk_FBtK">قائمة تشغيل ندوات الأكاديمية على يوتيوب</a>
